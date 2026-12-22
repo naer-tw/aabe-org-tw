@@ -1,1 +1,1 @@
-{"version":"1.5.2","languages":{"zh-hant":{"hash":"zh-hant_80eb4f8684a34d1","wasm":null,"page_count":1},"zh-tw":{"hash":"zh-tw_7cb93ed8f4ce7","wasm":null,"page_count":105}},"include_characters":["_","‿","⁀","⁔","︳","︴","﹍","﹎","﹏","＿"]}
+{"version":"1.5.2","languages":{"zh-tw":{"hash":"zh-tw_4ecbed4ef69e4","wasm":null,"page_count":105},"zh-hant":{"hash":"zh-hant_80eb4f8684a34d1","wasm":null,"page_count":1}},"include_characters":["_","‿","⁀","⁔","︳","︴","﹍","﹎","﹏","＿"]}
