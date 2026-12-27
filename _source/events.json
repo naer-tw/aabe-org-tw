@@ -2,7 +2,7 @@
   "_meta": {
     "schema": "1.1",
     "purpose": "全站活動狀態單一來源，供 _source/deploy-automation/events_check.py 對表、apply_events.py 回填多頁卡片；欄位定義見規劃書「官網UIUX_改善規劃_20260914.md」第一批工作項1＋第三批工作項3",
-    "updated": "2026-09-18",
+    "updated": "2026-12-27",
     "fields": "id/title/display_title/start/end/status(upcoming|ended|cancelled)/record_url/cta_label/cta_url(舊版扁平欄位，events_check.py 仍讀取，保留相容)/badge(卡片徽章顯示文字，可人工覆寫；未填時由 status 與日期推得)/cta{label,url}(新版結構化欄位，apply_events.py 回填依據；url 可為 null＝純文字狀態不連結)/pages[]"
   },
   "events": [
@@ -258,6 +258,26 @@
         "/act/"
       ],
       "note": "2026-10-14 新增：72 團體兒少十大承諾起跑記者會，活動當日已舉行；完整記錄專頁 10/15 上線（記者會完整記錄專頁線，理事長核可上線前不推）。；2026-10-18 /act/ 最新活動改依日期列此卡，pages[] 補「/act/」"
+    },
+    {
+      "id": "2027-02-14-sexuality-education-training",
+      "title": "協助宣傳｜孩子開口問的那天，你準備好了嗎？2027 性教育課程",
+      "display_title": "協助宣傳｜孩子開口問的那天，你準備好了嗎？2027 性教育課程",
+      "start": "2026-12-27",
+      "end": "2027-02-14",
+      "status": "upcoming",
+      "record_url": null,
+      "cta_label": "看兩種報法 →",
+      "cta_url": "/events/2027-02-14-sexuality-education-training/",
+      "badge": "1 月 30 日截止，額滿為止",
+      "cta": {
+        "label": "看兩種報法 →",
+        "url": "/events/2027-02-14-sexuality-education-training/"
+      },
+      "pages": [
+        "/events/"
+      ],
+      "note": "2026-12-22 新增：協助宣傳（非辦理單位）。start 是上線日，end 是開課日 2027-02-14；簡章寫的截止日是 2027-01-30。專頁過了 1/30 只會提醒「先問主辦單位還收不收」，不替主辦宣布截止。1/31 起先看主辦單位的頁面：確定不收了，再把 status 改 ended、badge 改「已截止」、end 改成當天，跑 apply_events.py。"
     }
   ]
 }
