@@ -101,11 +101,11 @@
         139,
         162,
         206,
-        1206
+        1221
       ],
       "contexts": [
         "0c4a8bb7ec",
-        "541c7478bf",
+        "69b0bb83ac",
         "801f2c08de",
         "a3df8a897b",
         "f279dbe47c"
@@ -130,7 +130,7 @@
       "count": 2,
       "lines_20260906": [
         57,
-        79
+        81
       ],
       "contexts": [
         "cb03998aac",
@@ -157,9 +157,9 @@
       "file": "press/index.html",
       "count": 3,
       "lines_20260906": [
-        682,
-        733,
-        801
+        715,
+        766,
+        834
       ],
       "contexts": [
         "013d90156c",
@@ -242,7 +242,7 @@
         139,
         162,
         206,
-        1206
+        1221
       ],
       "contexts": [
         "0c4a8bb7ec",
@@ -272,7 +272,7 @@
       "count": 2,
       "lines_20260906": [
         58,
-        79
+        81
       ],
       "contexts": [
         "5e957085a7",
@@ -303,19 +303,19 @@
       "file": "press/index.html",
       "count": 6,
       "lines_20260906": [
-        640,
-        682,
-        707,
-        778,
-        795,
-        801
+        673,
+        715,
+        740,
+        811,
+        828,
+        834
       ],
       "contexts": [
         "013d90156c",
         "019577419f",
         "0a9b818904",
-        "3b4bc0889c",
-        "6285ddc9a6",
+        "62fe339b74",
+        "820f53b6de",
         "be8ea4c441"
       ],
       "reason": "文案、meta 描述或 JSON-LD 中的引用；數字改動時須人工一併更新"
@@ -345,8 +345,8 @@
       "file": "index.html",
       "count": 2,
       "lines_20260906": [
-        1053,
-        1058
+        1068,
+        1073
       ],
       "contexts": [
         "d5e8b88d2d",
@@ -359,7 +359,7 @@
       "file": "press/2026-08-13-counselor-salary-and-manpower/index.html",
       "count": 1,
       "lines_20260906": [
-        313
+        315
       ],
       "contexts": [
         "1a1bb3b737"
@@ -441,7 +441,7 @@
         15,
         29,
         137,
-        223
+        224
       ],
       "contexts": [
         "9a3dd2781d",
@@ -457,8 +457,8 @@
       "file": "press/index.html",
       "count": 2,
       "lines_20260906": [
-        257,
-        268
+        290,
+        301
       ],
       "contexts": [
         "d5e8b88d2d",
@@ -577,7 +577,7 @@
       "file": "press/index.html",
       "count": 1,
       "lines_20260906": [
-        647
+        680
       ],
       "contexts": [
         "fefafd7ba6"
@@ -710,11 +710,11 @@
         162,
         206,
         694,
-        1206
+        1221
       ],
       "contexts": [
         "04d00010a9",
-        "4a2fbd2d0b",
+        "2a57b591e4",
         "801f2c08de",
         "8ad8fa3dd9",
         "d3f432d439",
@@ -775,15 +775,15 @@
       "file": "press/index.html",
       "count": 4,
       "lines_20260906": [
-        625,
-        707,
-        733,
-        795
+        658,
+        740,
+        766,
+        828
       ],
       "contexts": [
         "1b13ee22a9",
         "229c7a9aed",
-        "3b4bc0889c",
+        "820f53b6de",
         "be8ea4c441"
       ],
       "reason": "文案、meta 描述或 JSON-LD 中的引用；數字改動時須人工一併更新"
@@ -860,13 +860,13 @@
         10,
         139,
         152,
-        1200
+        1215
       ],
       "contexts": [
+        "2a57b591e4",
         "61d8ef79a7",
         "a3df8a897b",
-        "eb251aa1d7",
-        "fa294b96fe"
+        "eb251aa1d7"
       ],
       "reason": "文案、meta 描述或 JSON-LD 中的引用；數字改動時須人工一併更新"
     },
@@ -894,7 +894,7 @@
       "count": 2,
       "lines_20260906": [
         59,
-        78
+        80
       ],
       "contexts": [
         "43d261c7bb",
@@ -923,7 +923,7 @@
       "file": "press/index.html",
       "count": 1,
       "lines_20260906": [
-        692
+        725
       ],
       "contexts": [
         "2bbe64096d"
@@ -935,8 +935,8 @@
       "file": "index.html",
       "count": 2,
       "lines_20260906": [
-        1072,
-        1200
+        1087,
+        1215
       ],
       "contexts": [
         "61d8ef79a7",
@@ -949,7 +949,7 @@
       "file": "media/index.html",
       "count": 1,
       "lines_20260906": [
-        380
+        489
       ],
       "contexts": [
         "fc8be507b7"
@@ -997,7 +997,7 @@
       "file": "press/index.html",
       "count": 1,
       "lines_20260906": [
-        300
+        333
       ],
       "contexts": [
         "7a36a240a0"
@@ -1112,7 +1112,7 @@
         139,
         162,
         206,
-        1206
+        1221
       ],
       "contexts": [
         "0c4a8bb7ec",
@@ -1144,7 +1144,7 @@
       "count": 2,
       "lines_20260906": [
         56,
-        79
+        81
       ],
       "contexts": [
         "4a2a58ad67",
@@ -1171,18 +1171,18 @@
       "file": "press/index.html",
       "count": 5,
       "lines_20260906": [
-        612,
-        630,
-        682,
-        733,
-        801
+        645,
+        663,
+        715,
+        766,
+        834
       ],
       "contexts": [
         "013d90156c",
         "0a9b818904",
         "1b13ee22a9",
-        "dffe36fd14",
-        "fef8bf989d"
+        "d161c93f88",
+        "dffe36fd14"
       ],
       "reason": "文案、meta 描述或 JSON-LD 中的引用；數字改動時須人工一併更新"
     },
@@ -1207,7 +1207,7 @@
       "file": "llms.txt",
       "count": 1,
       "lines_20260906": [
-        83
+        85
       ],
       "contexts": [
         "df48b668ae"
@@ -1233,7 +1233,7 @@
       "file": "llms.txt",
       "count": 1,
       "lines_20260906": [
-        83
+        85
       ],
       "contexts": [
         "df48b668ae"
