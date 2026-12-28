@@ -2,7 +2,7 @@
   "_meta": {
     "schema": "1.1",
     "purpose": "全站活動狀態單一來源，供 _source/deploy-automation/events_check.py 對表、apply_events.py 回填多頁卡片；欄位定義見規劃書「官網UIUX_改善規劃_20260914.md」第一批工作項1＋第三批工作項3",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "fields": "id/title/display_title/start/end/status(upcoming|ended|cancelled)/record_url/cta_label/cta_url(舊版扁平欄位，events_check.py 仍讀取，保留相容)/badge(卡片徽章顯示文字，可人工覆寫；未填時由 status 與日期推得)/cta{label,url}(新版結構化欄位，apply_events.py 回填依據；url 可為 null＝純文字狀態不連結)/pages[]"
   },
   "events": [
@@ -278,6 +278,28 @@
         "/events/"
       ],
       "note": "2026-12-22 新增：協助宣傳（非辦理單位）。start 是上線日，end 是開課日 2027-02-14；簡章寫的截止日是 2027-01-30。專頁過了 1/30 只會提醒「先問主辦單位還收不收」，不替主辦宣布截止。1/31 起先看主辦單位的頁面：確定不收了，再把 status 改 ended、badge 改「已截止」、end 改成當天，跑 apply_events.py。"
+    },
+    {
+      "id": "2026-12-28-juvenile-justice-act-hearing",
+      "title": "本盟出席｜少事法公聽會：多數支持被害人參與，紀錄塗銷還要談清楚",
+      "display_title": "本盟出席｜少事法公聽會：多數支持被害人參與，紀錄塗銷還要談清楚",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "status": "ended",
+      "record_url": null,
+      "cta_label": "看重點摘要 →",
+      "cta_url": "/events/2026-12-28-juvenile-justice-act-hearing/",
+      "badge": "12 月 28 日 · 本盟出席",
+      "cta": {
+        "label": "看重點摘要 →",
+        "url": "/events/2026-12-28-juvenile-justice-act-hearing/"
+      },
+      "pages": [
+        "/",
+        "/events/",
+        "/events/2026-12-28-juvenile-justice-act-hearing/"
+      ],
+      "note": "2026-12-28 新增：立法院司法及法制委員會舉行之公聽會，本盟出席發言（非主辦）。"
     }
   ]
 }
